@@ -52,7 +52,7 @@ public record LoaderState<T>(bool Loading, bool Loaded, T? Result, Exception? Fa
     {
         failure = default;
 
-        if (Loading || Result is not null)
+        if (Loading || Failure is null)
         {
             return false;
         }
