@@ -7,6 +7,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlazorHooked", "BlazorHooke
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Demo", "Demo\Demo.csproj", "{37CEA85B-7E35-4D48-A54B-2451B8842B99}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlazorHooked.Tests", "tests\BlazorHooked.Tests\BlazorHooked.Tests.csproj", "{20E746AE-EB0C-4499-A54E-5E1C2E291ED4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{37CEA85B-7E35-4D48-A54B-2451B8842B99}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{37CEA85B-7E35-4D48-A54B-2451B8842B99}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{37CEA85B-7E35-4D48-A54B-2451B8842B99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{20E746AE-EB0C-4499-A54E-5E1C2E291ED4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20E746AE-EB0C-4499-A54E-5E1C2E291ED4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20E746AE-EB0C-4499-A54E-5E1C2E291ED4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20E746AE-EB0C-4499-A54E-5E1C2E291ED4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
