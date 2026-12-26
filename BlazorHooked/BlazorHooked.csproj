@@ -24,9 +24,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.*" Condition="'$(TargetFramework)' == 'net10.0'" />
-		<PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.0.*" Condition="'$(TargetFramework)' == 'net11.0'" />
-		<PackageReference Include="oneof" Version="3.0.*" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.Web" Condition="'$(TargetFramework)' == 'net10.0'" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.Web" Condition="'$(TargetFramework)' == 'net11.0'" />
+		<PackageReference Include="oneof" />
 	</ItemGroup>
 
 </Project>
