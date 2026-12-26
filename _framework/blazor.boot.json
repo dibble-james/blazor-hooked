@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "Demo",
   "resources": {
-    "hash": "sha256-8REA/+zy8ONeUSFmL2JWABMWpGIb9DJqTHRTquzRIIM=",
+    "hash": "sha256-UcWGRLz4MzO6ER5Hu9fb22AmLDaidtRpfGLTsMrOJ04=",
     "fingerprinting": {
       "Havit.Blazor.Components.Web.2eynqhzw09.wasm": "Havit.Blazor.Components.Web.wasm",
       "Havit.Blazor.Components.Web.Bootstrap.1bqvgb127m.wasm": "Havit.Blazor.Components.Web.Bootstrap.wasm",
@@ -57,8 +57,8 @@
       "System.pvl3sv0rb6.wasm": "System.wasm",
       "netstandard.k9ytymupk7.wasm": "netstandard.wasm",
       "System.Private.CoreLib.3ok7rt881i.wasm": "System.Private.CoreLib.wasm",
-      "BlazorHooked.z7vj9tyurx.wasm": "BlazorHooked.wasm",
-      "Demo.bewl52nw4f.wasm": "Demo.wasm",
+      "BlazorHooked.4pslx1sanj.wasm": "BlazorHooked.wasm",
+      "Demo.i22dcvu7uv.wasm": "Demo.wasm",
       "Havit.Blazor.Components.Web.Bootstrap.resources.ceirwz8wb7.wasm": "Havit.Blazor.Components.Web.Bootstrap.resources.wasm",
       "dotnet.js": "dotnet.js",
       "dotnet.native.1t8lwibe0f.js": "dotnet.native.js",
@@ -139,8 +139,8 @@
       "System.Threading.k8cf2wcdwp.wasm": "sha256-TFK7q9x+PM2iaxmJn8laMc9FMdlQQKbhcu+lakHVO4g=",
       "System.pvl3sv0rb6.wasm": "sha256-ezYyOdV5UZyKZd1bqnQFVWPhxDJRKyRLdNJD/Wv5oy8=",
       "netstandard.k9ytymupk7.wasm": "sha256-uOxetFzIdk0JEnSZr85VDnDIHDXx4kCOVzN2QCLcJdQ=",
-      "BlazorHooked.z7vj9tyurx.wasm": "sha256-zwGUJxUh9UBC1PpJkLBsaensYnZ+kbpQutLEgru16j8=",
-      "Demo.bewl52nw4f.wasm": "sha256-Q3QX+3JH6Px2Yl75eRZS9qnZGmicBTmed+aiVD83Gzo="
+      "BlazorHooked.4pslx1sanj.wasm": "sha256-iCmf0NXSxdcptlYkRafSpaqT4ibhm9PNbRgvv4FEYJg=",
+      "Demo.i22dcvu7uv.wasm": "sha256-RqxXCTFs+z+A8oeG9bdtk3Rq0kQNV1PRuDY65ROVveQ="
     },
     "satelliteResources": {
       "cs": {
