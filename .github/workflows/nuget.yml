@@ -8,12 +8,14 @@ on:
     paths:
       - BlazorHooked/**
       - tests/**
+      - Directory.Packages.props
       - .github/workflows/nuget.yml
   pull_request:
     branches: [main]
     paths:
       - BlazorHooked/**
       - tests/**
+      - Directory.Packages.props
       - .github/workflows/nuget.yml
 
 jobs:
