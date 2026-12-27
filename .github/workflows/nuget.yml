@@ -21,6 +21,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@v4
       - name: Get the version
@@ -43,9 +46,15 @@ jobs:
         run: dotnet test tests/BlazorHooked.Tests/BlazorHooked.Tests.csproj --no-restore -c Release
       - name: Pack
         run: dotnet pack BlazorHooked/BlazorHooked.csproj --no-restore -c release -o artifacts --include-symbols /p:SymbolPackageFormat=snupkg /p:AssemblyVersion=1.0.0.0 /p:Version=${{ steps.tag.outputs.VERSION }}
+      - name: NuGet login
+        if: github.ref_type == 'tag'
+        id: login
+        uses: NuGet/login@v1.2.0
+        with:
+          user: ${{ secrets.NUGET_USER }}
       - name: Push
         if: github.ref_type == 'tag'
         env:
-          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
+          NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
           VERSION: ${{ steps.tag.outputs.VERSION }}
         run: dotnet nuget push "artifacts/BlazorHooked.$VERSION.nupkg" -s https://api.nuget.org/v3/index.json -k "$NUGET_API_KEY"
